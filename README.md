@@ -1,11 +1,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Trio Riawan: Informatics Student | Web & Mobile Dev Enthusiast | UI/UX Designer. Cinematic title card: a black hole whose accretion disk is drawn from 486 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Trio Riawan: Frontend Developer &amp; UI/UX Designer. Cinematic title card: a black hole whose accretion disk is drawn from 486 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Trio Riawan</b> · Informatics Student | Web & Mobile Dev Enthusiast | UI/UX Designer</p>
+<p align="center"><b>Trio Riawan</b> · Frontend Developer &amp; UI/UX Designer</p>
 <p align="center"><a href="mailto:trioriawan1111@gmail.com"><img src="./assets/links/email.svg" alt="trioriawan1111@gmail.com" height="28"></a></p>
 
 > **Mission brief.** I focus on turning UI/UX designs into responsive web and mobile experiences. Currently studying Informatics Engineering in Bali and interning at PT Central Saga Mandala, where I’m sharpening my skills across Laravel, Next.js, and Kotlin by building real-world projects from scratch.
